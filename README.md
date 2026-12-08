@@ -42,9 +42,10 @@ and scopes. Hosted connections require no local Node.js installation or copied
 token. They use the same domain controls and account entitlements as the local
 clients. Existing grants never expand automatically.
 
-The hosted submission ZIP is separate from the public GitHub plugin catalog. It is not
-listed in the universal OpenAI directory yet. Native views, mentions and Events
-need compatible host support and their own verification.
+For company prospecting and campaign preparation, connect to the six-tool
+[hosted directory connector](https://app.dmfaster.com/mcp/directory) and authorize
+your DM Faster workspace in the browser. Find matching companies, save a private
+shortlist, and create a campaign draft with sending disabled.
 
 ## Instagram ICP prospecting
 
