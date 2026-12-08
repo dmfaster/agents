@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dmfaster/dm-faster",
+  "title": "DM Faster",
+  "description": "Find companies, save private shortlists, and create campaign drafts with sending disabled.",
+  "version": "2.0.0",
+  "websiteUrl": "https://dmfaster.com/docs/agents",
+  "repository": {
+    "url": "https://github.com/dmfaster/agents",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://app.dmfaster.com/dmfaster-directory-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.dmfaster.com/mcp/directory"
+    }
+  ]
+}
